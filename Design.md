@@ -1,5 +1,5 @@
-Recipe UML
-![](https://github.com/ychenwei/yin-chenwei-webdev/raw/master/wiki_attach/Screen%20Shot%202017-05-28%20at%2011.29.27%20PM.png?raw=true)
+# Recipe Class Diagram
+![Recipe Class Diagram](https://github.com/ychenwei/yin-chenwei-webdev/blob/master/wiki_attach/Screen%20Shot%202017-05-28%20at%2011.29.27%20PM.png)
 
-Social UML
-![](https://github.com/ychenwei/yin-chenwei-webdev/raw/master/wiki_attach/Screen%20Shot%202017-05-28%20at%2011.29.40%20PM.png?raw=true)
+# Relation Class Diagram
+![Relation Class Diagram](https://github.com/ychenwei/yin-chenwei-webdev/blob/master/wiki_attach/Screen%20Shot%202017-05-28%20at%2011.29.40%20PM.png)
