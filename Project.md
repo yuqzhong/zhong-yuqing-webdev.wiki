@@ -11,20 +11,20 @@
 2. //mynetdiary-food-search: https://www.programmableweb.com/api/mynetdiary-food-search
 
 // still searching API for recipes
-Project-Description
+# Project-Description
 
 Project Name: TBD 
-Teammate: Chenwei Yin
+Teammate: Chenwei Yin, Chengyang Chen
 
-Problem statement
+## Problem statement
 
   There’s always a moment that we are tired of eating outside and willing to try something new by ourselves at home. The problem here is that most of the time we don’t have the ready-to-go recipe in hand and confused about where to find the ingredient to cook. There might be other moment that we discover a great recipe and want to share it with others, but lack the platform to share it. Another problem is that some ingredients are hard to find, they are owned by local stores but local stores also lack the platform to sell them.
 
-Proposed solution
+## Proposed solution
 
   The solution to the above problem is creating a platform where gourmands could find the wanted recipe and know places to buy the ingredients. Recipe owners could share their recipes and instruction videos. Ingredient store sellers could post their stores and ingredients they have.
 
-Potential domain
+## Potential domain
 
 Recipe: Recipes include ingredients, Nutrition facts
 Ingredient: ingredients of recipe
@@ -40,7 +40,7 @@ Ingredient seller: list available ingredients in his/her store
 Anonymous: view recipe, view ingredient, view store information
 Goals for each human User
 
-Admin:
+## Admin:
 
 CRUD webpages
 CRUD other users
