@@ -1,5 +1,5 @@
 1. A user related to another user: 
-* A regular user can follow another regular users/recipe provider by clicking the ‘follow’ button at their profile pages.Recipe providers & merchants cannot follow other people.
+* A regular user can follow another regular users/recipe provider by clicking the ‘follow’ button on their profile pages.Recipe providers & merchants cannot follow other people.
 * Any type of user can message other users by clicking the ‘message’ button on their profile pages
 2. A user searches for a list of domain objects that match criteria: 
 * A regular user can search recipes by typing the ingredient/name or any other words at the search bar.
