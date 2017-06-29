@@ -9,5 +9,5 @@ this repository. You can find them in the /public folder.
 
 Quick links:
 a. My hosted environment on Heroku: https://webdev-2017summer.herokuapp.com/    
-b. My project: https://webdev-2017summer.herokuapp.com/project/index.html    
+b. My project: https://cs5610-final-project-sum-2017.herokuapp.com/#!/
 c. My assignments:https://webdev-2017summer.herokuapp.com/assignment/index.html
